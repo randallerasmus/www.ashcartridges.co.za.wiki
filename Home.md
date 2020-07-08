@@ -1,1 +1,1 @@
-Welcome to the www.ashcartridges.co.za wiki!
+Welcome to the https://ashcartridges.co.za 
